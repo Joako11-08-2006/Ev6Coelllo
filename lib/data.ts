@@ -1,0 +1,68 @@
+import type { Course } from "@/components/CourseCard";
+
+export let coursesData: Course[] = [
+  {
+    id: 1,
+    nombre: "React Avanzado",
+    descripcion: "Domina hooks, context API, React Query y patrones avanzados para construir aplicaciones escalables.",
+    categoria: "Frontend",
+    duracion: 40,
+    status: "Activo",
+  },
+  {
+    id: 2,
+    nombre: "Next.js Full Stack",
+    descripcion: "Aprende a construir aplicaciones full stack con Next.js 14, App Router, Server Actions y bases de datos.",
+    categoria: "Frontend",
+    duracion: 50,
+    status: "En Progreso",
+  },
+  {
+    id: 3,
+    nombre: "Node.js y Express",
+    descripcion: "Construye APIs RESTful robustas con Node.js, Express, autenticación JWT y manejo de errores.",
+    categoria: "Backend",
+    duracion: 35,
+    status: "Activo",
+  },
+  {
+    id: 4,
+    nombre: "PostgreSQL y Prisma",
+    descripcion: "Diseño de bases de datos relacionales, consultas optimizadas y ORM moderno con Prisma.",
+    categoria: "Base de Datos",
+    duracion: 30,
+    status: "Finalizado",
+  },
+  {
+    id: 5,
+    nombre: "Docker y Kubernetes",
+    descripcion: "Containerización de aplicaciones, orquestación con Kubernetes y despliegue en la nube.",
+    categoria: "DevOps",
+    duracion: 45,
+    status: "En Progreso",
+  },
+  {
+    id: 6,
+    nombre: "React Native",
+    descripcion: "Desarrollo de aplicaciones móviles multiplataforma con React Native, Expo y navegación nativa.",
+    categoria: "Mobile",
+    duracion: 42,
+    status: "Activo",
+  },
+  {
+    id: 7,
+    nombre: "Seguridad Web",
+    descripcion: "OWASP Top 10, penetration testing, autenticación OAuth2 y protección contra vulnerabilidades comunes.",
+    categoria: "Seguridad",
+    duracion: 28,
+    status: "Finalizado",
+  },
+  {
+    id: 8,
+    nombre: "TypeScript Avanzado",
+    descripcion: "Tipos genéricos, decoradores, namespaces y mejores prácticas para proyectos empresariales.",
+    categoria: "Frontend",
+    duracion: 25,
+    status: "Activo",
+  },
+];
